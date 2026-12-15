@@ -358,7 +358,7 @@ const ContactPage = () => {
               {/* Showroom Actions */}
               <div className="showroom-actions-row">
                 <a
-                  href="https://www.google.com/maps/search/?api=1&query=9.665110,77.157913"
+                  href="https://www.google.com/maps/dir/?api=1&destination=Moneyratna+Gold+and+Jewellery+Private+Limited+Anakkara&destination_place_id=ChIJge9dRW-rBzsRlSOOEVMrd4k"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn-showroom-action primary"
@@ -371,11 +371,11 @@ const ContactPage = () => {
             {/* Embedded Google Map */}
             <div className="showroom-map-pane">
               <iframe
-                src="https://maps.google.com/maps?q=9.665110,77.157913&hl=en&z=17&output=embed"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3738.5755307687573!2d77.15543707478896!3d9.665116590423946!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b07ab6f455def81%3A0x89772b53118e2395!2sMoneyratna%20Gold%20and%20Jewellery%20Private%20Limited%20Anakkara!5e1!3m2!1sen!2sin!4v1796469115015!5m2!1sen!2sin"
                 title="Moneyratna Jewellery Anakkara Location"
                 loading="lazy"
                 allowFullScreen=""
-                referrerPolicy="no-referrer-when-downgrade"
+                referrerPolicy="strict-origin-when-cross-origin"
               ></iframe>
             </div>
 
